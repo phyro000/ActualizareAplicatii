@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+apps/
+downloaded_apps/
+pending_updates/
+.client_state_*.json
+download_history.json
+
+new_calc.exe
+*.log

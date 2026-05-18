@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  server:
+    build: .
+    container_name: activitate20_server
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./apps:/app/apps
+      - ./download_history.json:/app/download_history.json
+    restart: unless-stopped
